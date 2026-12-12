@@ -22,3 +22,7 @@ ScreenRecording_*.mov
 /ScreenRecording_*.mp4
 /copy_*.mov
 .DS_Store
+
+# Retired app recording retained locally only
+/drivesense-app.mp4
+/drivesense-app-poster.jpg
