@@ -1,0 +1,79 @@
+/* Additional leaves in the field notebook */
+.folio,.resume-list,.study article {
+  background:var(--paper-warm);
+  border-radius:6px;
+  border:1px solid var(--paper-rule);
+  box-shadow:0 18px 32px -22px #14182a50;
+  overflow:hidden;
+}
+.folio>div,.study article {padding:clamp(22px,4vw,58px)}
+.folio h3,.study h2 {font:520 clamp(1.6rem,3vw,2.65rem)/1.12 Fraunces,serif;margin:12px 0 20px}
+.folio p,.study p {font:400 clamp(1.1rem,1.5vw,1.3rem)/1.5 Newsreader,serif;max-width:62ch}
+.folio small,.milestones figcaption,.resume-list small,.study small,.feature-link span,.study nav {
+  font:500 .8rem/1.6 'JetBrains Mono',monospace;letter-spacing:.04em;
+}
+.folio small,.resume-list small,.study small {color:#74521a}
+.folio a:hover,.study a:hover {text-decoration:underline}
+.award-story,.honor-pair,.card.flagship,.study .split {display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.award-story {background:var(--navy);color:var(--paper-warm);gap:0}
+.award-story h3,.award-story small,.plaque {color:var(--gold-2)}
+.folio img,.milestones img,.feature-link img,.study img,.study video {display:block;width:100%;height:auto}
+.award-story>img {aspect-ratio:3/4;max-height:660px;object-fit:cover}
+.plaque {margin-top:24px;display:flex;align-items:center;gap:20px}
+.plaque img {width:clamp(76px,10vw,130px);aspect-ratio:9/16;border:4px solid white;transform:rotate(-3deg)}
+.honor-pair {margin:22px 0}
+.honor-pair>article>img {aspect-ratio:2/1;object-fit:cover;object-position:50% 44%}
+.honor-pair h3 {font-size:clamp(1.4rem,2vw,2rem)}
+.milestones {display:grid;grid-template-columns:repeat(3,1fr);gap:1vw;margin:36px 0 0}
+.milestones img {aspect-ratio:2/3;object-fit:cover;border:5px solid white}
+.milestones figcaption {grid-column:1/-1;text-align:center;margin-top:8px}
+.card.flagship {grid-column:1/-1;align-items:center;min-height:0}
+.flagship .card-meta {padding:2vw}
+.flagship .title {font-size:clamp(1.6rem,3vw,2.6rem)}
+.flagship .desc {font-size:1.18rem}
+.feature-link {background:var(--navy);color:white}
+.feature-link img,.study img {aspect-ratio:3/2}
+.feature-link span {display:block;padding:16px;color:var(--gold-2)}
+.feature-link:hover span {text-decoration:underline}
+.resume-list :is(summary,p,details>div) {padding:22px 4%;font:500 clamp(1.1rem,2vw,1.5rem) Fraunces,serif}
+.resume-list :is(details,p) {border-bottom:1px solid var(--paper-rule)}
+.resume-list summary,.resume-list button {cursor:pointer}
+.resume-list :is(summary:hover,details[open]) {color:white;background:var(--navy)}
+.resume-list :is(p,details>div) {display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.resume-list details>div {justify-content:start;font:1rem/1.6 'JetBrains Mono',monospace;overflow-wrap:anywhere}
+.resume-list a,.resume-list button {font:inherit;background:none;border:none;color:var(--gold-2);text-decoration:underline}
+.study {--navy:#1e2740;--paper-warm:#fbf7f2;--paper-rule:#14182a25;margin:0;color:#14182a;
+  background:linear-gradient(#2834580a 1px,transparent 1px),linear-gradient(90deg,#2834580a 1px,transparent 1px),linear-gradient(125deg,#aab9ee,#efdbdf) fixed;
+  background-size:32px 32px,32px 32px,cover}
+.study * {box-sizing:border-box}
+.study main {width:min(1120px,92vw);margin:0 auto;padding-bottom:64px}
+.study nav {display:flex;justify-content:space-between;gap:1em;padding:28px 0;border-bottom:1px solid #14182a55}
+.study a {color:inherit;text-underline-offset:5px}
+.study h1 {font:600 clamp(3rem,12vw,9rem)/1 Fraunces,serif;letter-spacing:-.055em;margin:42px 0 12px}
+.study h1 span {color:#875d1a}
+.study article,.study figure {margin:24px 0}
+.study video {background:#11182b;border-radius:6px}
+.study figure video {aspect-ratio:16/9}
+.study figcaption,.study summary {font:500 .85rem/1.5 'JetBrains Mono',monospace;margin-top:12px}
+.study summary {cursor:pointer}
+.study .path {padding:22px;background:var(--navy);color:#fff;line-height:2;font-family:'JetBrains Mono',monospace}
+.study .split {align-items:center}
+.study .safety {background:var(--navy);color:white}
+.safety small,.safety a {color:#e6c079}
+.study .ask {border-top:5px solid #49599e}
+.study .ask video {max-width:300px;aspect-ratio:720/1564;margin:auto}
+.study .gallery {margin:24px 0}
+@media(max-width:760px){
+  .award-story,.honor-pair,.card.flagship,.study .split {grid-template-columns:minmax(0,1fr)}
+  .milestones img {border-width:2px}
+  .card.flagship {padding-inline:14px}
+  .flagship .ribbon {letter-spacing:0}
+  .study .ask video {max-height:72vh}
+}
+.flagship .reg-marks {display:contents}
+.flagship .title .em,.flagship .stack span {color:#785418}
+.flagship .date {opacity:.8}
+.flagship .card-meta,.feature-link {min-width:0}
+@media(max-width:760px){
+  .flagship .ribbon span:last-child {display:none}
+}

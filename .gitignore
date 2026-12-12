@@ -12,3 +12,13 @@ ScreenRecording_*.mov
 /ProfessionalHeadshot.jpg
 /SamANDRoary.jpeg
 /TrafficLight Demo.MOV
+
+# Private source media. Commit only reviewed derivatives.
+/8EE*.JPG
+/IMG_*.JPG
+/IMG_*.jpeg
+/DSC09284.jpg
+/FIU Celebration Banners.png
+/ScreenRecording_*.mp4
+/copy_*.mov
+.DS_Store
