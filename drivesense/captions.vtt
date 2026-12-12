@@ -1,0 +1,90 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.680
+Introducing DriveSense, an intelligent driver health monitoring
+and emergency response system.
+
+00:00:04.700 --> 00:00:07.520
+The system integrates six PPG sensors, a multiplexer,
+
+00:00:07.520 --> 00:00:11.190
+an ESP32 and a Raspberry Pi,
+along with the mobile app.
+
+00:00:11.280 --> 00:00:13.700
+Optical sensors use red and infrared light
+
+00:00:13.700 --> 00:00:16.100
+to estimate the driver's heart rate
+and blood oxygen saturation.
+
+00:00:16.100 --> 00:00:18.840
+The multiplexer enables communication
+with all six sensors
+
+00:00:18.840 --> 00:00:21.500
+while the ESP32 processes the collected signals.
+
+00:00:21.600 --> 00:00:23.940
+Raspberry Pi receives the processed readings
+
+00:00:23.940 --> 00:00:26.920
+and relays them to the mobile application
+via Bluetooth Low Energy.
+
+00:00:27.200 --> 00:00:30.460
+During normal operation, the application
+displays real-time biometrics,
+
+00:00:30.460 --> 00:00:32.200
+evaluates signal quality,
+
+00:00:32.200 --> 00:00:35.610
+and continuously monitors for physiological abnormalities.
+
+00:00:35.740 --> 00:00:39.160
+When an abnormality is confirmed,
+Safety Sensi is activated.
+
+00:00:40.000 --> 00:00:42.700
+Sensi: Samantha, your heart rate has been unusually high.
+
+00:00:42.920 --> 00:00:44.370
+Are you feeling okay?
+
+00:00:44.840 --> 00:00:47.680
+[Beep] Driver: No, I'm feeling a little dizzy.
+
+00:00:47.760 --> 00:00:49.340
+Sensi: I'm sorry you're feeling dizzy.
+
+00:00:49.420 --> 00:00:51.560
+Please pull over as soon as it is safe.
+
+00:00:51.900 --> 00:00:54.260
+If you need emergency help, call 911.
+
+00:00:54.500 --> 00:00:56.240
+Would you like me to call Mom?
+
+00:00:56.900 --> 00:00:58.360
+Driver: Yes, please.
+
+00:01:00.200 --> 00:01:03.180
+Driving sessions are stored locally
+with optional cloud synchronization,
+
+00:01:03.180 --> 00:01:06.270
+providing detailed biometric summaries
+and safety event history.
+
+00:01:06.290 --> 00:01:09.840
+Ask Sensi integrates OpenAI to provide
+context-aware explanations
+
+00:01:09.840 --> 00:01:12.970
+of biometric readings, driving sessions
+and system functionality.
+
+00:01:13.100 --> 00:01:16.140
+This is DriveSense, where your health is in your hands.

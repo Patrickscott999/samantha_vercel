@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Samantha Scott — Computer Engineering</title>
-<meta name="description" content="Samantha Scott · Computer Engineering senior at FIU. Embedded systems, software engineering, IoT. Interactive portfolio with live demos." />
+<meta name="description" content="Samantha Scott · Computer Engineering at FIU. Embedded systems, software, AI, enterprise IT and analytics. Interactive portfolio with live demos." />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1918,6 +1918,7 @@
     .cursor-ring { display: none !important; }
   }
 </style>
+<link rel="stylesheet" href="/assets/portfolio.css">
 </head>
 <body>
 
@@ -1934,6 +1935,7 @@
       <a href="#work">Work</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
+      <a href="#resumes">Résumés</a>
       <a class="cta" href="#contact">Get in touch</a>
     </nav>
   </div>
@@ -1944,10 +1946,12 @@
   <div class="rail-fill" aria-hidden="true"></div>
   <button class="dot" data-target="#top"        aria-label="Hero"><span class="label">01 · Hero</span></button>
   <button class="dot" data-target="#about"      aria-label="About"><span class="label">02 · About</span></button>
+  <button class="dot" data-target="#honors" aria-label="Honors"><span class="label">02B · Honors</span></button>
   <button class="dot" data-target="#work"       aria-label="Projects"><span class="label">03 · Projects</span></button>
   <button class="dot" data-target="#skills"     aria-label="Skills"><span class="label">04 · Skills</span></button>
   <button class="dot" data-target="#experience" aria-label="Experience"><span class="label">05 · Experience</span></button>
   <button class="dot" data-target="#education"  aria-label="Education"><span class="label">06 · Education</span></button>
+  <button class="dot" data-target="#resumes" aria-label="Résumés"><span class="label">06B · Résumés</span></button>
   <button class="dot" data-target="#contact"    aria-label="Contact"><span class="label">07 · Contact</span></button>
 </nav>
 
@@ -1968,14 +1972,14 @@
             <span class="loc">Miami, FL</span>
           </div>
 
-          <div class="award-banner reveal" role="note" aria-label="Award — Outstanding Bachelor's Graduate Award, Florida International University, Fall 2026">
+          <a href="#honors" class="award-banner reveal" aria-label="Award — Outstanding Graduate Award, Florida International University, Fall 2026">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="9.5" r="5.5" />
               <polygon points="12 6.7, 12.72 8.42, 14.58 8.54, 13.15 9.75, 13.62 11.56, 12 10.6, 10.38 11.56, 10.85 9.75, 9.42 8.54, 11.28 8.42" fill="currentColor" stroke="none" />
               <path d="M9.9 14.2 8.2 20.4l3.8-2.1 3.8 2.1-1.7-6.2" />
             </svg>
-            <span>Outstanding Bachelor's Graduate Award&nbsp;·&nbsp;<strong>Fall 2026</strong>&nbsp;—&nbsp;Florida International University</span>
-          </div>
+            <span>Outstanding Graduate Award&nbsp;·&nbsp;<strong>Fall 2026</strong>&nbsp;—&nbsp;Florida International University</span>
+          </a>
 
           <h1 class="reveal d1">
             Samantha<br />
@@ -1986,16 +1990,11 @@
           </h1>
 
           <div class="role reveal d2">
-            <span>Embedded Systems</span>
-            <span class="sep">/</span>
-            <span>Software Engineering</span>
-            <span class="sep">/</span>
-            <span>IoT</span>
+            <span>Computer Engineering</span>
           </div>
 
           <p class="tagline reveal d3">
-            <strong>FIU senior · 3.99 GPA · 2026 Outstanding Graduate.</strong> Building embedded systems and
-            software with a focus on <em>IoT, instrumentation, and reliable engineering.</em>
+            I build <em>embedded systems and AI applications</em> that turn sensor data into decisions. My work draws on experience in enterprise IT and data analytics.
           </p>
 
           <div class="hero-actions reveal d4">
@@ -2059,7 +2058,7 @@
 
       <div class="readout reveal">
         <div class="cell">
-          <div class="k">GPA</div>
+          <div class="k">Latest GPA</div>
           <div class="v" data-count-to="3.99" data-count-format="twoDecimal">3.99<span class="small"> / 4.0</span></div>
         </div>
         <div class="cell">
@@ -2067,8 +2066,8 @@
           <div class="v">Embedded · Software</div>
         </div>
         <div class="cell">
-          <div class="k">Graduating</div>
-          <div class="v">Dec 2026</div>
+          <div class="k">FIU cohort</div>
+          <div class="v">Fall 2026</div>
         </div>
         <div class="cell">
           <div class="k">Certified</div>
@@ -2112,18 +2111,17 @@
         </div>
         <div class="about-body reveal d1">
           <p class="dropcap">
-            I'm a Computer Engineering senior at <span class="mark">Florida International
-            University</span>, graduating in December 2026 with a 3.99 GPA and
-            recognized as the Fall 2026 Outstanding Bachelor's Graduate in
-            Electrical and Computer Engineering.
+            At <span class="mark">Florida International University</span>, I brought my Computer Engineering coursework to the test bench. For DriveSense, I worked on a question that connects hardware, software and human judgment. When should a reading from a steering wheel prompt a driver check-in?
+          </p>
+          <p>As a head teller in Jamaica, I supervised a team responsible for daily balancing and compliance. Today I lead student assistants in FIU Housing IT, where we troubleshoot the devices and networks that students rely on every day.
           </p>
           <p>
             My focus is <span class="mark">embedded systems, firmware, and software
             development</span>. I build across hardware and software, from ESP32
-            multi-sensor firmware and Raspberry Pi Linux tools to React Native
+            sensor integration and Raspberry Pi Linux tools to React Native
             applications with real-time telemetry and cloud-backed data.
             I work with C/C++, Python, TypeScript, I²C, BLE, and automated
-            testing, including on-device AI integration when it serves the system.
+            testing, including tests of offline safety workflows.
           </p>
         </div>
       </div>
@@ -2131,6 +2129,37 @@
   </section>
 
   <!-- ============ PROJECTS ============ -->
+  <section id="honors" data-screen-label="02B Honors &amp; Recognition">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="sec-tag">02B · FIU / Computer Engineering<span class="rule"></span></div>
+        <h2>Honors &amp; Recognition<span class="gold-stop">.</span></h2>
+      </div>
+      <article class="folio award-story reveal">
+        <img loading="lazy" decoding="async" src="/assets/honors/ceremony-540.webp" srcset="/assets/honors/ceremony-540.webp 540w, /assets/honors/ceremony-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Samantha accepting the award on stage at the FIU induction ceremony">
+        <div><small>Fall 2026 · Electrical and Computer Engineering</small>
+          <h3>Outstanding Graduate Award</h3>
+          <p>FIU’s College of Engineering and Computing recognized my academic achievement and exemplary service to the department, FIU and the community while pursuing a Bachelor of Science in Computer Engineering.</p>
+          <a class="plaque" href="/assets/honors/plaque-1200.webp"><img loading="lazy" decoding="async" src="/assets/honors/plaque-540.webp" srcset="/assets/honors/plaque-540.webp 540w, /assets/honors/plaque-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Outstanding Graduate Award plaque">View the inscription ↗</a>
+        </div>
+      </article>
+      <div class="honor-pair">
+        <article class="folio reveal"><img loading="lazy" decoding="async" src="/assets/honors/ring-540.webp" srcset="/assets/honors/ring-540.webp 540w, /assets/honors/ring-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Engineering ring held up against FIU’s panther mural">
+          <div><h3>Order of the Engineer</h3><p>My ring reminds me to put public safety first, speak honestly about the limits of my work and take responsibility for the systems I help build.</p></div>
+        </article>
+        <article class="folio reveal"><div><small>Featured in FIU News</small>
+          <h3><a href="https://cec.fiu.edu/news-events/news/2026/celebrating-outstanding-fall-2026-graduates-at-induction-to-the-profession-ceremony.html">Celebrating Outstanding Fall 2026 Graduates at Induction to the Profession Ceremony ↗</a></h3>
+          <img loading="lazy" src="/assets/honors/fiu.webp" width="960" height="400" alt="FIU News profile of Samantha Scott under Electrical and Computer Engineering">
+        </div></article>
+      </div>
+      <figure class="milestones reveal">
+        <img loading="lazy" decoding="async" src="/assets/milestones/campus-540.webp" srcset="/assets/milestones/campus-540.webp 540w, /assets/milestones/campus-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="On campus in graduation robes at FIU">
+        <img loading="lazy" decoding="async" src="/assets/milestones/portrait-540.webp" srcset="/assets/milestones/portrait-540.webp 540w, /assets/milestones/portrait-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Celebrating with my graduation banner">
+        <img loading="lazy" decoding="async" src="/assets/milestones/art-540.webp" srcset="/assets/milestones/art-540.webp 540w, /assets/milestones/art-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Graduation artwork with an FIU panther and cap and gown">
+        <figcaption>Fall 2026 · Celebrating with my FIU community</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="work" data-screen-label="03 Projects">
     <span class="gut-num left" aria-hidden="true">03</span>
     <div class="wrap">
@@ -2142,50 +2171,24 @@
           </svg>
         </h2>
         <p style="margin-top:14px; max-width:60ch; color:var(--paper-ink-soft); font-family:'Newsreader',serif; font-size:1.02rem;">
-          Seven working specimens — four with live in-browser demos, plus a
-          live screen-capture of the DriveSense app. Drag the sliders, step the
-          state machine, enable the camera. The originals live on the bench and
-          in a GitHub repo; this is the live exhibit.
+          Explore DriveSense, step through a traffic light state machine or try gesture recognition with your camera.
         </p>
       </div>
 
       <div class="proj-grid">
 
-        <article class="card demo-card reveal" data-status="latest" data-stack="biometrics embedded c microcontroller bluetooth mobile app esp32 i2c typescript react native supabase linux firmware ai">
+        <article class="card demo-card reveal flagship" data-status="latest" data-stack="biometrics embedded c microcontroller bluetooth mobile app esp32 i2c typescript react native supabase linux firmware ai raspberry pi ble expo sqlite postgresql openai nlp logistic regression data visualization automated testing">
           <div class="ribbon"><span><span class="led" aria-hidden="true"></span>Specimen · 03.A — Biometric Steering Wheel</span><span>Most recent · 2026</span></div>
           <span class="reg-marks" aria-hidden="true"><i></i></span>
           <header class="card-meta">
-            <h3 class="title">Biometric Steering Wheel <span class="em">&amp; Mobile App</span></h3>
-            <div class="date">Driver-verification system · Companion mobile app</div>
-            <p class="desc">
-              DriveSense is a biometric steering-wheel and mobile safety system.
-              I developed ESP32 firmware for continuous multi-sensor PPG acquisition
-              using MAX30102 sensors and a TCA9548A I²C multiplexer, and built
-              React Native/TypeScript features for telemetry, driver profiles,
-              emergency contacts, and response workflows. Supabase supports driver
-              data and incident logging; Sensi adds on-device AI-powered voice
-              interaction. The app screen capture is shown below.
-            </p>
+            <h3 class="title">DriveSense <span class="em">/ Senior Design</span></h3>
+            <div class="date">Biometric driver monitoring · Team 18</div>
+            <p class="desc">Six sensors on the wheel feed a mobile app that checks signal quality and looks for persistent changes in heart rate. Safety Sensi runs offline and uses deterministic rules for driver check-ins. Ask Sensi uses OpenAI in the cloud to explain warnings and compare trips the driver has authorized it to access.</p>
             <div class="stack">
-              <span>ESP32</span><span>MAX30102</span><span>I²C</span><span>React Native</span><span>TypeScript</span><span>Supabase</span><span>On-device AI</span>
+              <span>ESP32</span><span>MAX30102</span><span>I²C</span><span>React Native</span><span>TypeScript</span><span>Supabase</span><span>Offline Safety Logic</span><span>OpenAI</span>
             </div>
           </header>
-          <div class="demo-mount demo-phone">
-            <div class="device">
-              <video
-                data-src="drivesense-app.mp4"
-                poster="drivesense-app-poster.jpg"
-                autoplay
-                muted
-                loop
-                controls
-                playsinline
-                preload="auto"
-                aria-label="Screen recording of the DriveSense companion mobile app — enrollment, live status and driver-verification workflow."
-              ></video>
-            </div>
-            <div class="cap">DriveSense app · screen capture · 02:44</div>
-          </div>
+          <a class="feature-link" href="/drivesense/"><img loading="lazy" decoding="async" src="/assets/drivesense/showcase-540.webp" srcset="/assets/drivesense/showcase-540.webp 540w, /assets/drivesense/showcase-1200.webp 1200w" sizes="(max-width:720px) 92vw, 42vw" alt="Samantha with the DriveSense prototype and senior design poster"><span>Explore the case study and walkthrough →</span></a>
         </article>
 
         <article class="card demo-card reveal d1" data-status="shipped" data-stack="zybo fpga embedded c vhdl state machine">
@@ -2467,7 +2470,20 @@
           </div>
         </div>
         <div class="skill-block reveal d2" style="grid-column: 1 / -1;">
-          <h4>Systems</h4>
+          <h4>Mobile, AI &amp; data analytics</h4>
+          <div class="pills">
+            <button class="pill" type="button" data-skill="Expo" aria-pressed="false">Expo<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="SQLite" aria-pressed="false">SQLite<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="PostgreSQL" aria-pressed="false">PostgreSQL<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="OpenAI" aria-pressed="false">OpenAI<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="NLP" aria-pressed="false">NLP<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="Logistic regression" aria-pressed="false">Logistic regression<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="Data visualization" aria-pressed="false">Data visualization<span class="clear-x">×</span></button>
+            <button class="pill" type="button" data-skill="Automated testing" aria-pressed="false">Automated testing<span class="clear-x">×</span></button>
+          </div>
+        </div>
+        <div class="skill-block reveal" style="grid-column:1/-1">
+          <h4>Systems &amp; infrastructure</h4>
           <div class="pills">
             <button class="pill" type="button" data-skill="Linux" aria-pressed="false">Linux<span class="clear-x">×</span></button>
             <button class="pill" type="button" data-skill="Windows" aria-pressed="false">Windows<span class="clear-x">×</span></button>
@@ -2557,8 +2573,8 @@
 
       <div class="edu-grid">
         <div class="edu-card reveal" data-deg="DEG · BS">
-          <div class="gpa" data-count-to="3.99" data-count-format="twoDecimal">3.99<small>GPA</small></div>
-          <div class="degree">B.S. Computer Engineering</div>
+          <div class="gpa" data-count-to="3.99" data-count-format="twoDecimal">3.99<small>Latest GPA</small></div>
+          <div class="degree">B.S. Computer Engineering program</div>
           <div class="school">Florida International University</div>
           <div class="when">Aug 2024 — Dec 2026</div>
           <div class="edu-award">
@@ -2567,7 +2583,7 @@
               <polygon points="12 6.7, 12.72 8.42, 14.58 8.54, 13.15 9.75, 13.62 11.56, 12 10.6, 10.38 11.56, 10.85 9.75, 9.42 8.54, 11.28 8.42" fill="currentColor" stroke="none" />
               <path d="M9.9 14.2 8.2 20.4l3.8-2.1 3.8 2.1-1.7-6.2" />
             </svg>
-            Outstanding Bachelor's Graduate Award · Fall 2026
+            Outstanding Graduate Award · Fall 2026
           </div>
         </div>
         <div class="edu-card reveal d1" data-deg="AA">
@@ -2580,7 +2596,7 @@
 
       <div class="honors reveal d2">
         <span class="heading">Honors</span>
-        <span class="item award-headline">★ Outstanding Bachelor's Graduate Award (Fall 2026)</span>
+        <span class="item award-headline">★ Outstanding Graduate Award (Fall 2026)</span>
         <span class="item">Azure AZ-900</span>
         <span class="item">FIU Transfer Merit Scholarship</span>
         <span class="item">Adolfo Henriques Scholarship</span>
@@ -2592,6 +2608,27 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
+  <section id="resumes" data-screen-label="06B Résumés">
+    <div class="wrap">
+      <div class="sec-head reveal"><div class="sec-tag">06B · FIU / Computer Engineering<span class="rule"></span></div>
+        <h2>Résumés<span class="gold-stop">.</span></h2>
+      </div>
+      <div class="resume-list reveal"><details name="resume" id="resume-software"><summary>Software Engineering</summary>
+          <div><a href="/Samantha_Scott_Software_Engineering.pdf" target="_blank" rel="noopener">Preview PDF ↗</a>
+          <a href="/Samantha_Scott_Software_Engineering.pdf" download>Download PDF</a>
+          <button type="button">Copy PDF link</button><span role="status"></span></div>
+        </details><details name="resume" id="resume-embedded"><summary>Embedded Systems Engineering</summary>
+          <div><a href="/Samantha_Scott_Embedded_Engineer.pdf" target="_blank" rel="noopener">Preview PDF ↗</a>
+          <a href="/Samantha_Scott_Embedded_Engineer.pdf" download>Download PDF</a>
+          <button type="button">Copy PDF link</button><span role="status"></span></div>
+        </details><p>Electrical and Hardware Engineering<small>In preparation</small></p>
+        <p>IT and Systems Administration<small>In preparation</small></p>
+        <p>Business Intelligence and Data Analytics<small>In preparation</small></p>
+        </div>
+      <script defer src="/assets/resumes.js"></script>
+    </div>
+  </section>
+
   <section id="contact" data-screen-label="07 Contact">
     <span class="gut-num left" aria-hidden="true">07</span>
     <div class="wrap">

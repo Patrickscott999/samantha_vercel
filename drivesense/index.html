@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DriveSense · Samantha Scott</title>
+<meta name="description" content="Inside Team 18’s biometric steering wheel, mobile telemetry and two independent driver assistants.">
+<link rel="stylesheet" href="/assets/portfolio.css">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Italianno&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,30..100,0..1;1,9..144,400..900,30..100,0..1&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=JetBrains+Mono:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+</head>
+<body class="study">
+<main>
+  <nav><a href="/#work">← Samantha Scott</a><span>FIU / Senior Design · Team 18</span></nav>
+  <h1>DriveSense<span>.</span></h1>
+  <p>A driver shifts their grip and a pulse reading spikes. Should the car interrupt them? We built a biometric steering wheel and mobile app to distinguish unreliable signals from persistent changes that warrant a check-in.</p>
+  <figure>
+    <video id="system" controls playsinline preload="none" poster="/assets/drivesense/walkthrough.jpg" src="/assets/drivesense/walkthrough.mp4" aria-label="Completed DriveSense system walkthrough">
+      <track kind="captions" src="captions.vtt" srclang="en" label="English">
+      <track kind="descriptions" srclang="en" label="Scene descriptions" src="scenes.vtt">
+    </video>
+    <figcaption>01:18 · System walkthrough / hardware, live drive, simulated emergency and history</figcaption>
+    <details><summary>Read the demonstration sequence</summary>
+      <p>Six optical sensors sit around the wheel. The camera moves behind the rim to show the multiplexer and ESP32. The Raspberry Pi receives packets and forwards them to the phone, which graphs heart rate and estimated oxygen saturation.</p>
+      <p>During a simulated abnormal reading, The offline Safety Sensi assistant asks how the driver feels. The driver reports dizziness. Sensi suggests pulling over safely and offers to call a contact. After the driver agrees, the phone asks for confirmation. The final screens show stored drives, synchronized records, biometric summaries and the cloud-based Ask Sensi assistant explaining the sensors.</p>
+    </details>
+  </figure>
+  <article>
+    <small>01 / Signal path</small>
+    <h2>From the wheel to the phone</h2>
+    <div class="path">6 × MAX30102 PPG sensors → I²C multiplexer → ESP32 → BLE → Raspberry Pi → BLE → mobile app</div>
+    <p>The ESP32 samples the sensors through a shared bus. The Raspberry Pi checks and relays packets. The app decodes them for real-time charts and evaluates signal quality before using a reading.</p>
+    <div class="split">
+      <div><h3>My software contributions</h3>
+        <p>I designed mobile screens and built React Native features with TypeScript and Expo. I integrated BLE telemetry, driver profiles, emergency contacts, live charts and historical drive views. My work also included the response workflow, automated tests and system validation.</p>
+        <p>I tested communication between the hardware and the app, tracing sensor readings through the BLE connection to the mobile display.</p>
+      </div>
+      <div><h3>Our team’s prototype</h3>
+        <p>Team 18 integrated the wheel, sensors, ESP32 acquisition firmware and Raspberry Pi relay. Together we tested the full path from hand contact to the phone. Automated checks covered packet decoding, response interpretation, cancellation and consent. Bench tests exercised the physical connections and simulated warnings.</p>
+        <p>DriveSense is a senior design prototype. Its readings are estimates and the demonstration does not establish clinical accuracy.</p>
+      </div>
+    </div>
+  </article>
+  <article class="safety split">
+    <div><small>02 / Offline · English + Spanish</small>
+      <h2>Safety Sensi</h2>
+      <p>A loose grip can distort a pulse signal. The app filters poor-quality readings, establishes a personal heart-rate baseline from qualified samples and checks for a sustained abnormality across multiple readings before starting a safety check.</p>
+      <p>On-device speech recognition and text-to-speech support English and Spanish. Logistic regression classifies intent alongside natural language processing rules. Deterministic logic controls the response, even without internet access.</p>
+    </div>
+    <div>
+      <h3>“Are you feeling okay?”</h3>
+      <p>The driver can answer by voice or tap. If they need assistance, Sensi offers guidance and asks permission to contact someone from their profile. Opening the dialer still leaves the final call confirmation with the driver.</p>
+      <a href="#system" id="jump">Watch the simulated check-in · 00:37 ↑</a>
+    </div>
+  </article>
+  <article class="ask split">
+    <div><small>03 / Cloud · Generative AI</small>
+      <h2>Ask Sensi</h2>
+      <p>“What is my personalized baseline?” The recording shows a driver granting access to driving data, asking about typical heart rates and then asking how their own baseline was calculated.</p>
+      <p>Authenticated Supabase Edge Functions connect the app to OpenAI. DriveSense knowledge and authorized driving history give the assistant context to explain biometric trends, interpret a safety warning or compare two drives.</p>
+      <p>Ask Sensi runs independently of the emergency workflow. Its answers cannot trigger a safety check, change an escalation decision or place a call.</p>
+      <small>01:06 · Ask Sensi demonstration</small>
+    </div>
+    <video controls playsinline preload="none" poster="/assets/drivesense/ask.jpg" src="/assets/drivesense/ask.mp4" aria-label="Ask Sensi data permission and personalized baseline conversation"></video>
+  </article>
+  <article>
+    <small>04 / Driving history</small>
+    <h2>What stays on the phone?</h2>
+    <p>SQLite keeps a local record of drives, readings and alerts for each profile. Drivers can revisit a trip without a network connection. With consent, the app synchronizes records to Supabase using PostgreSQL. Sharing drive context with Ask Sensi is a separate choice.</p>
+  </article>
+  <h2>At the FIU showcase</h2>
+  <div class="split gallery">
+    <img loading="lazy" src="/assets/drivesense/team-540.webp" srcset="/assets/drivesense/team-540.webp 540w, /assets/drivesense/team-1200.webp 1200w" sizes="(max-width:760px) 92vw, 45vw" alt="Team members demonstrating hand placement on the prototype">
+    <img loading="lazy" src="/assets/drivesense/poster-540.webp" srcset="/assets/drivesense/poster-540.webp 540w, /assets/drivesense/poster-1200.webp 1200w" sizes="(max-width:760px) 92vw, 45vw" alt="Samantha with the DriveSense engineering poster">
+  </div>
+  <nav aria-label="Portfolio"><a href="/#work">← All projects</a><a href="/#contact">Get in touch ↗</a></nav>
+</main>
+<script>
+document.querySelector('#jump').addEventListener('click', () => {
+  const player = document.querySelector('#system');
+  player.currentTime = 37;
+  player.play().catch(() => player.focus());
+});
+</script>
+</body>
+</html>
